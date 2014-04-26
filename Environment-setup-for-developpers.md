@@ -10,6 +10,8 @@ For Macintosh :
 `ant build_osx`
 
 # IDE Setup
-Open Eclipse, select File > New > Project
-Select "Java Project from Existing Ant Build File"
-Select the build.xml file and write a project name
+Open Eclipse, select `File > New > Project`
+
+Select _Java Project from Existing Ant Build File_
+
+Select the `build.xml` file and write a project name

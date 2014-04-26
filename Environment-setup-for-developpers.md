@@ -1,0 +1,15 @@
+# Setup
+Clone the repository to your computer (git clone ...)
+[Download ant](https://ant.apache.org/bindownload.cgi) if you want to build outside an IDE
+
+# Build (command line)
+For windows : 
+`ant build_windows`
+
+For Macintosh :
+`ant build_osx`
+
+# IDE Setup
+Open Eclipse, select File > New > Project
+Select "Java Project from Existing Ant Build File"
+Select the build.xml file and write a project name

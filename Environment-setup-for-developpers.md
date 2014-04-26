@@ -15,4 +15,4 @@ Open Eclipse, select `File > New > Project`
 
 Select _Java Project from Existing Ant Build File_
 
-Select the `build.xml` file and write a project name
+Select the `build.xml` file and the javac task matching with your system (Windows / OSX)

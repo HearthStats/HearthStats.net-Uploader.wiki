@@ -1,5 +1,6 @@
 # Setup
-Clone the repository to your computer (git clone ...)
+Clone the repository to your computer (git clone ...). It takes several minutes since all jar dependencies are stored in the repository.
+
 [Download ant](https://ant.apache.org/bindownload.cgi) if you want to build outside an IDE
 
 # Build (command line)

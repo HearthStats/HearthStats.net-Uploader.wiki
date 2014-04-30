@@ -2,6 +2,7 @@
 Clone the repository to your computer. You can either:
 * use git to clone the repository, or
 * download the source for a release from https://github.com/HearthStats/HearthStats.net-Uploader/releases
+
 It takes several minutes since all jar dependencies are stored in the repository.
 
 A build script for Ant is provided that will make Windows and OS X executables for you without you needing further configuration. [Download Ant](https://ant.apache.org/bindownload.cgi) to do that from your command line, or use Ant directly in your IDE (most Java IDEs like Eclipse, IntelliJ and Netbeans have Ant in-built). 

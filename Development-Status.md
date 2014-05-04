@@ -1,6 +1,6 @@
 ## Where is the HearthStats Uploader up to?
 
-The HearthStats Uploader works for most people, most of the time — but it's not yet perfect. Here's the development status as at 3 May 2014:
+The HearthStats Uploader works for most people, most of the time — but it's not yet perfect. Here's the development status as at 4 May 2014:
 
 ### Platforms
 
@@ -59,4 +59,4 @@ The HearthStats Uploader works by monitoring the Hearthstone game window, analys
 | **Custom Decks**  | :white_circle: OK    | Reliably detects which deck you're playing with, but does not perform OCR on deck names so decks must be manually assigned to slots |
 | **Hero/Class**    | :white_circle: OK    | Detects your class and opponent's class most of the time, but a number of people have filed bug reports saying it has problems. Does not (yet) detect golden heroes |
 | **Victory/Defeat** | :black_circle: Good | Pretty reliable now    													   |
-| **Collection**    | :red_circle: Poor    | No support (yet! for detecting your collection or what cards are in your deck |
+| **Collection**    | :red_circle: Poor    | No support (yet!) for detecting your collection or what cards are in your deck |

@@ -5,7 +5,7 @@ Enabling the _Show deck overlay when match stats_ option will display the 'deck 
 * Click on a card to mark it as used
 * Right-click on a card to unmark it
 
-If you enable the new _Screen Analysis + Log Monitoring_ mode (see [[Options:-Monitoring]]) then it will automatically mark off cards for you, however this mode is new and not working perfectly yet.
+If you enable the new _Screen Analysis + Log Monitoring_ mode (see [[Options: Monitoring]]) then it will automatically mark off cards for you, however this mode is new and not working perfectly yet.
 
 The uploader gets the list of cards from HearthStats.net, so if you haven't listed the cards in your deck on HearthStats.net then the popup won't appear. Log in to [HearthStats.net](HearthStats.net) to set up your decks first.
 

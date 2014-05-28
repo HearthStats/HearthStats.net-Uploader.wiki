@@ -19,7 +19,9 @@ Now the build is managed with maven so it is pretty standard.
 http://scala-ide.org/download/sdk.html
 
 ### Update sites
+
 Scala plugins : http://download.scala-ide.org/sdk/helium/e38/scala211/stable/site
+
 m2e for scala : http://alchim31.free.fr/m2e-scala/update-site
 
 ## Import project

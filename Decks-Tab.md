@@ -8,6 +8,8 @@ Create your decks on the HearthStats.net site first, then return to the Decks ta
 
 ![Deck slots in Hearthstone](https://cloud.githubusercontent.com/assets/1667484/3244962/fa72a5f8-f16d-11e3-988b-4b0b3cc8cbc4.png)
 
+You can now use the Delete (X) button to remove a deck from Hearthstats in the same way as you do on Hearthstone. The remaining decks will shift to match what you have in Hearthstone.
+
 ## Importing Decks into Hearthstone
 
 The HearthStats Uploader can automatically import a deck into Hearthstone for you. To use this feature, navigate to to 'My Collection' in Hearthstone, choose an empty deck slot, then click the 'Create' button in the HearthStats Uploader. The HearthStats Uploader will then take over your mouse for a few seconds while it creates that deck for you in Hearthstone.

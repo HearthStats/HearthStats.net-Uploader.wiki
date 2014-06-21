@@ -16,9 +16,12 @@ Now the build is managed with maven so it is pretty standard.
 ## Scala setup
 
 ### Full IDE download
+_Download the IDE for Scala >= 2.11.1_
+
 http://scala-ide.org/download/sdk.html
 
 ### Update sites
+_These are not required to add if you download the full IDE above._
 
 Scala plugins : http://download.scala-ide.org/sdk/helium/e38/scala211/stable/site
 

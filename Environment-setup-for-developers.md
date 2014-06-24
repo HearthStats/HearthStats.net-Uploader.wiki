@@ -15,6 +15,8 @@ Now the build is managed with maven so it is pretty standard.
 
 ## Scala setup
 
+Note : You need scala 2.11 for this project, and Eclipse IDE (in stable versions) does not yet support multiple versions of scala.
+
 ### Full IDE download
 _Download the IDE for Scala >= 2.11.1_
 

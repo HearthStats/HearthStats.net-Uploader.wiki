@@ -8,7 +8,7 @@ It takes several minutes since all jar dependencies were stored in the repositor
 Now the build is managed with maven so it is pretty standard.
 
 # Build (command line)
-`mvn package -DskipTests` (we still have to fix those)
+`mvn package` 
 
 
 # Eclipse IDE Setup

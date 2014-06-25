@@ -37,3 +37,5 @@ Open Eclipse, select `File > Import > Existing Maven Project`
 To run the application from Eclipse, there is a little trick. You need to run ```net.hearthstats.Main```, from the context of the project related to your OS.
 
 ![](http://i.imgur.com/VWsDJQ4.png)
+
+This is because the implementation of ```ProgramHelper``` is platform-specific. (this class allows to detect the process of HearthStone, take screenshots, find the HS logs ...)

@@ -27,29 +27,62 @@ If you're using the [Spring Tool Suite](http://spring.io/tools) version of Eclip
 
 ### Full IDE download
 
-If you're using a standard version of Eclipse, then you need to manually download and install Scala support. 
+If you don't have Eclipse installed, or don't mind installing another copy, then the easiest option is to download the full Scala IDE for Eclipse bundle. It comes with everything you need:
 
-* _Download the IDE for Scala >= 2.11.1_ \\ http://scala-ide.org/download/sdk.html
-* Follow the instructions it gives you
+* _Download the IDE for Scala >= 2.11.1_ from  http://scala-ide.org/download/sdk.html
 
 ### Update sites
 
-_These are not required to add if you download the full IDE above._
+If you already have Eclipse, you can install the plugins manually. _These are not required to add if you download the full IDE above._
 
-Alternately install these plugins:
 * Help > Install New Software...
 * Click Add... then add each of these sites:
-** Scala plugins : http://download.scala-ide.org/sdk/helium/e38/scala211/stable/site
-** m2e for scala : http://alchim31.free.fr/m2e-scala/update-site
+  * Scala plugins : http://download.scala-ide.org/sdk/helium/e38/scala211/stable/site
+  * m2e for scala : http://alchim31.free.fr/m2e-scala/update-site
 * Follow the install process to install the plugins
 
 ## Import project
 Open Eclipse, select `File > Import > Existing Maven Project`
 
-## Start the uploader
+## Build the uploader
 
-To run the application from Eclipse, there is a little trick. You need to run ```net.hearthstats.Main```, from the context of the project related to your OS.
+To build the uploader, the first time:
+* Right-click on the `uploader-parent` project
+* Click Run As > Maven Build
+* In the 'Goals' section of the popup, type `package`
+* Click 'Run'
 
-![](http://i.imgur.com/VWsDJQ4.png)
+Maven should now build the uploader for you. Next time you run the build, Eclipse should remember those settings and run it immediately, without showing the popup again.
 
-This is because the implementation of ```ProgramHelper``` is platform-specific. (this class allows to detect the process of HearthStone, take screenshots, find the HS logs ...)
+If you have any trouble you can always build from the command line without using Eclipse. As long as you have Maven installed, just open a Terminal (OS X) or Command Prompt (Windows), change directory to where the code is located, then run `mvn package` to build.
+
+## Run the uploader
+
+If you've run the build above then you can start the application directly from the target folders:
+* OS X: uploader-osx/target/HearthStats.app
+* Windows uploader-win/target/HearthStats.exe
+
+However you can also run the application from Eclipse, which is a little quicker and lets you run it in the debugger. The settings are slightly different depending on your operating system:
+
+### Running in Eclipse on Windows
+
+* Navigate to the file /uploader-win/src/main/scala/net/hearthstats/win/HearthStatsWin.scala in the package explorer
+* Right-click and choose Run As > Scala Application
+
+### Running in Eclipse on Mac OS X
+
+* Navigate to the file /uploader-osx/src/main/scala/net/hearthstats/osx/HearthStatsOsx.scala in the package explorer
+* Right-click and choose Run As > Scala Application
+  * You will probably get an error this first time, because we haven't set the necessary JVM parameters!
+* Right-click again and choose Run As > Run Configurations
+* Check that your Main class is set to `net.hearthstats.osx.HearthStatsOsx`:
+![Screenshot of run configuration for OS X](https://cloud.githubusercontent.com/assets/1667484/3561698/49261bce-09d0-11e4-9408-64dca3cf6cb3.png)
+* Now add the following to the _VM Arguments_ section, replacing ####### with your actual path:
+  * "-Djna.library.path=/Users/#######/uploader-osx/target/HearthStats.app/Contents/MacOS"
+  * "-Djava.library.path=/Users/#######/uploader-osx/target/HearthStats.app/Contents/MacOS"
+  * "-DLOG_FILE=Library/Application Support/HearthStatsUploader/log.txt"
+  * "-Xdock:icon=/Users/#######/uploader-osx/target/HearthStats.app/Contents/Resources/icon.icns"
+  * -Xms96m
+  * -Xmx192m
+![Screenshot of VM Arguments for OS X](https://cloud.githubusercontent.com/assets/1667484/3561708/9b6b1f38-09d0-11e4-8f4c-b695de3a5700.png)
+* Now click _Run_

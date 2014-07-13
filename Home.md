@@ -10,6 +10,7 @@ It will contain information for developers and users... but we're just starting 
 
 * **[[Decks Tab]]**
 * **[[Options: Monitoring]]**
+* **[[Options: Game Language]]**
 * **[[Options: OS X Notifications]]**
 * **[[Options: Deck Overlay]]**
 * **[[Options: Match Popup]]**

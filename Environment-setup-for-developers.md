@@ -17,15 +17,7 @@ Now the build is managed with maven so it is pretty standard.
 
 Note: You need Scala 2.11 for this project, and Eclipse IDE (in stable versions) does not yet support multiple versions of Scala. Here are three ways to get add Scala to Eclipse
 
-### Scala support in Spring Tool Suite
-
-If you're using the [Spring Tool Suite](http://spring.io/tools) version of Eclipse, you can add Scala support from the Extensions list:
-* View the Dashboard (Help > Dashboard)
-* Click the Extensions tab
-* Tick the Scala IDE for Eclipse checkbox
-* Click Install
-
-### Full IDE download
+### Full IDE download (recommended)
 
 If you don't have Eclipse installed, or don't mind installing another copy, then the easiest option is to download the full Scala IDE for Eclipse bundle. It comes with everything you need:
 
@@ -40,6 +32,16 @@ If you already have Eclipse, you can install the plugins manually. _These are no
   * Scala plugins : http://download.scala-ide.org/sdk/helium/e38/scala211/stable/site
   * m2e for scala : http://alchim31.free.fr/m2e-scala/update-site
 * Follow the install process to install the plugins
+
+
+### Scala support in Spring Tool Suite
+
+If you're using the [Spring Tool Suite](http://spring.io/tools) version of Eclipse, you can add Scala support from the Extensions list:
+* View the Dashboard (Help > Dashboard)
+* Click the Extensions tab
+* Tick the Scala IDE for Eclipse checkbox
+* Click Install
+
 
 ## Import project
 Open Eclipse, select `File > Import > Existing Maven Project`

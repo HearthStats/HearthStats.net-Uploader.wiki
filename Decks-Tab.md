@@ -38,4 +38,4 @@ You can edit the deck to fix mistakes, or even just to change a card or two! The
 So if you have two Argent Squires, simply write:
 > 2 Argent Squire
 
-If you misspell a card name or get the format wrong, another popup will tell you can give you an opportunity to fix it up.
+If you misspell a card name, or get the format wrong, another popup will tell you and give you an opportunity to fix it up.
